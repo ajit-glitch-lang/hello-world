@@ -8,6 +8,6 @@ A simple Python greeting script.
 python hello.py
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just run it with Python 3.
